@@ -1,0 +1,456 @@
+html {
+  font-family: cursive;
+}
+
+body {
+  margin: 0;
+  background-color: salmon;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 15px;
+  margin: 15px;
+  background-color: brown;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#container-for-notes-and-trash {
+  display: flex;
+  align-items: center;
+  margin: 5px;
+}
+
+#container-for-search-and-view {
+  display: flex;
+  align-items: center;
+  margin: 5px;
+}
+
+#notes-btn {
+  border-width: 4px;
+  transform: scale(1.1);
+}
+
+.header-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50%;
+  padding: 10px;
+  margin: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+.header-btn:hover {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+.header-btn:active {
+  transform: scale(0.9);
+}
+
+/* NOTES AND TRASH CSS RULES */
+
+#notes-div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: brown;
+  border-radius: 50px;
+  padding: 10px;
+  padding-top: 80px;
+  margin: 5px 15px;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#container-for-h2-and-add-note-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+#container-for-h2-and-add-note-btn h2 {
+  color: white;
+  padding: 0 15px;
+}
+
+#add-note-btn {
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  padding: 5px 20px;
+  font-size: 1.2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+#add-note-btn:hover:not([disabled]) {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+#add-note-btn:active:not([disabled]) {
+  transform: scale(0.9);
+}
+
+#add-note-btn[disabled] {
+  cursor: not-allowed;
+  filter: brightness(70%);
+}
+
+#create-new-note-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80%;
+  height: fit-content;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  background-color: white;
+  margin: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#title-of-note-input {
+  width: 60%;
+  font-size: 1.4em;
+  padding: 10px;
+  margin: 5px;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#title-of-note-input:focus {
+  outline: 4px solid brown;
+  border: none;
+}
+
+#content-of-note-textarea {
+  width: 80%;
+  font-size: 1.1em;
+  padding: 10px;
+  margin: 5px;
+  border: 2px solid salmon;
+  border-radius: 20px;
+  resize: none;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#content-of-note-textarea:focus {
+  outline: 4px solid brown;
+  border: none;
+}
+
+.cancel-or-save-create-note-btn {
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  margin-top: 10px;
+  margin-right: 5px;
+  padding: 5px 20px;
+  font-size: 1.2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+.cancel-or-save-create-note-btn:hover {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+.cancel-or-save-create-note-btn:active {
+  transform: scale(0.9);
+}
+
+.new-or-deleted-note-div {
+  display: flex;
+  width: 80%;
+  height: fit-content;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  background-color: white;
+  margin: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.container-for-title-and-content {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: break-word;
+  width: 90%;
+  height: fit-content;
+}
+
+.container-for-title-and-content * {
+  margin-top: 0;
+  margin-left: 5px;
+}
+
+.container-for-delete-or-restore-note-btn {
+  display: flex;
+  width: fit-content;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.delete-or-restore-note-btn {
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+.delete-or-restore-note-btn:hover {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+.delete-or-restore-note-btn:active {
+  transform: scale(0.9);
+}
+
+.delete-or-restore-note-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+#trash-div {
+  position: relative;
+  display: none;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: brown;
+  border-radius: 50px;
+  padding: 10px;
+  padding-top: 80px;
+  margin: 5px 15px;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#container-for-h2-and-delete-all-forever-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+#container-for-h2-and-delete-all-forever-btn h2 {
+  color: white;
+  padding: 0 15px;
+}
+
+/* DELETE ALL FOREVER CSS RULES */
+
+#delete-all-forever-btn {
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  padding: 5px 20px;
+  font-size: 1.2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+#delete-all-forever-btn:hover:not([disabled]) {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+#delete-all-forever-btn:active:not([disabled]) {
+  transform: scale(0.9);
+}
+
+#delete-all-forever-btn[disabled] {
+  cursor: not-allowed;
+  filter: brightness(70%);
+}
+
+#container-for-modal {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+#modal-for-delete-all-forever {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70%;
+  height: fit-content;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  background-color: brown;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#container-for-h2 {
+  width: 100%;
+  text-align: center;
+  color: white;
+  border-bottom: 2px solid salmon;
+}
+
+#container-for-p {
+  width: 100%;
+  text-align: center;
+  background-color: white;
+  padding: 5px;
+  font-size: 1.1em;
+}
+
+#modal-for-delete-all-forever button {
+  background-color: white;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  padding: 5px 20px;
+  margin: 15px 10px;
+  font-size: 1.2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.5s ease;
+}
+
+#modal-for-delete-all-forever button:hover:not([disabled]) {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+#modal-for-delete-all-forever button:active:not([disabled]) {
+  transform: scale(0.9);
+}
+
+#modal-for-delete-all-forever button[disabled] {
+  cursor: not-allowed;
+  filter: brightness(70%);
+}
+
+/* SEARCH CSS RULES */
+
+#container-for-close-and-input {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+}
+
+#close-input-btn:hover {
+  border-width: 4px;
+}
+
+#search-input {
+  font-size: 1.2em;
+  padding: 10px 5px;
+  margin: 5px;
+  border: 2px solid salmon;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#search-input:focus {
+  border-width: 4px;
+  outline: none;
+}
+
+@media (max-width: 426px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header-btn img {
+    width: 24px;
+    height: 24px;
+  }
+  #search-input {
+    width: 100%;
+    font-size: 1.1em;
+  }
+  body:has(button.table-view) .container-for-title-and-content {
+    width: 70%;
+  }
+  .delete-or-restore-note-btn {
+    padding: 5px;
+  }
+  .delete-or-restore-note-btn img {
+    width: 20px;
+    height: 20px;
+  }
+  #delete-all-forever-btn {
+    font-size: 1em;
+    padding: 5px;
+  }
+  #notes-div {
+    padding: 80px 5px 5px 5px;
+    margin: 0 5px;
+  }
+  #trash-div {
+    padding: 100px 5px 5px 5px;
+    margin: 5px;
+  }
+  #container-for-h2-and-delete-all-forever-btn h2 {
+    width: 30%;
+  }
+  body:has(button.table-view) .new-or-deleted-note-div {
+    width: 30% !important;
+  }
+  #modal-for-delete-all-forever {
+    width: 90%;
+  }
+}
+
+@media (min-width: 427px) and (max-width: 768px) {
+  body:has(button.table-view) .container-for-title-and-content {
+    width: 70%;
+  }
+  .delete-or-restore-note-btn {
+    padding: 5px;
+  }
+  .delete-or-restore-note-btn img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (min-width: 769px) {
+  body:has(button.table-view) .container-for-title-and-content {
+    width: 70%;
+  }
+}

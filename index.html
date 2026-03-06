@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div id="container-for-notes-and-trash">
+        <button class="header-btn" id="notes-btn">
+          <img src="assets/icons/notes.png" alt="Notes Icon" />
+        </button>
+        <button class="header-btn" id="trash-btn">
+          <img src="assets/icons/trash.png" alt="Trash Icon" />
+        </button>
+      </div>
+      <div id="container-for-search-and-view">
+        <button class="header-btn" id="search-btn">
+          <img src="assets/icons/search.png" alt="Search Icon" />
+        </button>
+        <button class="header-btn" id="view-btn">
+          <img src="assets/icons/list.png" alt="View Icon" />
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="notes-div">
+        <div id="container-for-h2-and-add-note-btn">
+          <h2>Your Notes</h2>
+          <button id="add-note-btn">+ Add</button>
+        </div>
+      </div>
+      <div id="trash-div">
+        <div id="container-for-h2-and-delete-all-forever-btn">
+          <h2>Your Trash</h2>
+          <button id="delete-all-forever-btn">Delete All Forever</button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
